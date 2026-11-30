@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "isla_combate",
+  "version": "${version}",
+  "name": "Isla Combate",
+  "description": "Comportamiento de combate de los enemigos de la Isla de Charybdis (tag chev_isla_mob): persecucion agresiva, movimiento fluido, planeo con elitros y picado con mazo (Densidad V), y cambio a espada al ir a golpear. Sustituye la IA de salto/planeo de Colossal (IslaMobAI.normal).",
+  "authors": [
+    "melhaivs"
+  ],
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.melhaivs.islacombate.IslaCombate"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "isla_combate.mixins.json"
+  ]
+}

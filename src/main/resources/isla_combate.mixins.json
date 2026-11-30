@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.melhaivs.islacombate.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "IslaMobAIMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
